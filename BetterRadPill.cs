@@ -9,7 +9,7 @@ using UnityEngine;
 namespace RadPillThreshold
 {
     [JsonObject(MemberSerialization.OptIn)]
-    [ModInfo("https://github.com/amelia-fresse/betterradpill")]
+    [ModInfo("https://github.com/amelia-fresse/oni-better-rad-pill")]
     public class BetterRadPillsModSettings
     {
         public const float VanillaIngestTime = 10f;
