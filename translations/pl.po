@@ -1,0 +1,28 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"Project-Id-Version: BetterRadPill 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Language: pl\n"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
+msgid "Rad threshold"
+msgstr "Próg promieniowania"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
+msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
+msgstr "Ile radów musi mieć Duplikant, zanim weźmie pigułkę przeciwradiacyjną.\n100 / 300 / 600 radów = łagodna / ciężka / skrajna choroba popromienna, 900 = niezdolność do działania."
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
+msgid "Pill swallow time (s)"
+msgstr "Czas połykania (s)"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
+msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
+msgstr "Ile sekund Duplikant połyka pigułkę przeciwradiacyjną. W podstawowej grze to 10 sekund."
+
+msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
+msgid "Not enough rads for a Rad Pill (threshold: {0})"
+msgstr "Za mało radów na pigułkę przeciwradiacyjną (próg: {0})"
