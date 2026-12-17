@@ -1,0 +1,27 @@
+msgid ""
+msgstr ""
+"Application: Oxygen Not Included\n"
+"Project-Id-Version: BetterRadPill 1.2.0\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.NAME"
+msgid "Rad threshold"
+msgstr ""
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.RADS.TOOLTIP"
+msgid "How many rads a Duplicant must have before taking a Rad Pill.\n100 / 300 / 600 rads = minor / major / extreme sickness, 900 = incapacitated."
+msgstr ""
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.NAME"
+msgid "Pill swallow time (s)"
+msgstr ""
+
+msgctxt "RadPillThreshold.STRINGS.OPTIONS.INGESTTIME.TOOLTIP"
+msgid "How many seconds a Duplicant spends swallowing a Rad Pill. The base game uses 10 seconds."
+msgstr ""
+
+msgctxt "RadPillThreshold.STRINGS.PRECONDITIONS.BELOW_RAD_THRESHOLD"
+msgid "Not enough rads for a Rad Pill (threshold: {0})"
+msgstr ""
